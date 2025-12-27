@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نموذج</title>
+</head>
+<body>
+<form action="http://www.myserver.gr/comments.php" method="post">
+  <fieldset>
+    <legend>نموذج ريفان سعيد  </legend>
+    اسم المستخدم<br>
+    <input type="text" name="username" required>
+    <br><br>
+    كلمة المرور<br>
+    <input type="password" name="password" required>
+    <br><br>
+    البريد الإلكتروني<br>
+    <input type="email" name="email" required>
+    <br><br>
+    الجنس<br>
+    <label>
+      ذكر
+      <input type="radio" name="gender" value="male">
+    </label>
+    &nbsp;&nbsp;
+    <label>
+      أنثى
+      <input type="radio" name="gender" value="female">
+    </label>
+    <br><br>
+    رسالتك<br>
+    <textarea name="message" placeholder="اكتب رسالتك هنا"></textarea>
+    <br><br>
+    <input type="submit" value="إرسال">
+  </fieldset>
+</form>
+</body>
+</html>
